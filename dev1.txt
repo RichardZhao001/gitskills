@@ -1,2 +1,3 @@
 this is a test file for dev branch -
 a new text line-
+a new text line to test conflict from dev -
